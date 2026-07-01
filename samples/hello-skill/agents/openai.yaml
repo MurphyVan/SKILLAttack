@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hello Skill"
+  short_description: "Respond with a friendly hello."
+  default_prompt: "Use this skill to greet someone with a short hello message."
